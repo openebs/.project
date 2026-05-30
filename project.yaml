@@ -1,56 +1,66 @@
 # .project metadata for OpenEBS
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Set cncf_slack_channel
-# TODO: Set identity_type under legal (has_dco, has_cla)
-# TODO: Add package_managers if distributed via registries
-
 schema_version: "1.0.0"
 slug: "openebs"
 name: "OpenEBS"
 description: "Open Source Container Attached Storage, built using Cloud Native Architecture, simplifies running Stateful Applications on Kubernetes"
 type: "project"
-project_lead: "githubhandle" # TODO: AUTO-DETECTED — please verify
-# TODO: Set CNCF Slack channel
-# cncf_slack_channel: "#openebs"
+project_lead: "@openebs/org-maintainers"
+cncf_slack_channel: "#openebs"
 
 maturity_log:
   - phase: "sandbox"
     date: "2024-10-10T00:00:00Z"
-    issue: "https://github.com/cncf/toc/pull/685" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/sandbox/issues/104"
 
 repositories:
   - "https://github.com/openebs/openebs"
+  - "https://github.com/openebs/mayastor"
+  - "https://github.com/openebs/mayastor-control-plane"
+  - "https://github.com/openebs/mayastor-extensions"
+  - "https://github.com/openebs/lvm-localpv"
+  - "https://github.com/openebs/zfs-localpv"
+  - "https://github.com/openebs/dynamic-localpv-provisioner"
+  - "https://github.com/openebs/rawfile-localpv"
 
 website: "https://www.openebs.io/"
 
-artwork: "https://landscape.cncf.io/logos/openebs.svg"
+artwork: "https://github.com/cncf/artwork/blob/main/examples/sandbox_l-r.md#openebs-logos"
 
 adopters:
-  path: "https://github.com/openebs/openebs/blob/main/ADOPTERS.md"
+  path: "https://github.com/openebs/community/blob/HEAD/ADOPTERS.md"
 
-# TODO: Add package manager identifiers if your project is distributed via registries
-# package_managers:
-#   docker: "openebs/openebs"
+package_managers:
+  helm-chart: "https://openebs.github.io/openebs"
+  docker-hub: "https://hub.docker.com/u/openebs"
 
 social:
-  twitter: "https://twitter.com/openebs"
+  youtube: "https://www.youtube.com/@openebscommunity6021"
 
 security:
   policy:
-    path: "https://github.com/openebs/openebs/blob/develop/SECURITY.md"
+    path: "https://github.com/openebs/community/blob/HEAD/SECURITY.md"
   contact:
     advisory_url: "https://github.com/openebs/openebs/security/advisories/new"
 
 governance:
+  governance_doc:
+    path: "https://github.com/openebs/community/blob/HEAD/GOVERNANCE.md"
   contributing:
-    path: "https://github.com/openebs/openebs/blob/develop/CONTRIBUTING.md"
+    path: "https://github.com/openebs/community/blob/HEAD/CONTRIBUTING.md"
   code_of_conduct:
-    path: "https://github.com/openebs/openebs/blob/develop/CODE_OF_CONDUCT.md"
+    path: "https://github.com/openebs/community/blob/HEAD/CODE_OF_CONDUCT.md"
+  community_calendar:
+    path: "https://zoom-lfx.platform.linuxfoundation.org/meetings/openebs?view=list"
+  roles_and_teams:
+    path: "https://github.com/openebs/community/blob/HEAD/GOVERNANCE.md#maintainers-contributors-and-adopters"
+  contributor_ladder:
+    path: "https://github.com/openebs/community/blob/HEAD/GOVERNANCE.md#contributor-ladder-how-to-become-a-maintainer"
 
 legal:
   license:
-    path: "https://github.com/openebs/openebs/blob/develop/LICENSE"
+    path: "https://github.com/openebs/community/blob/HEAD/LICENSE"
   identity_type:
     has_dco: true
     has_cla: false
@@ -59,7 +69,7 @@ legal:
 
 documentation:
   readme:
-    path: "https://github.com/openebs/openebs/blob/main/README.md"
+    path: "https://github.com/openebs/openebs/blob/HEAD/README.md"
 
 landscape:
   category: "Runtime"

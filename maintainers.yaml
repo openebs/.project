@@ -8,14 +8,12 @@ maintainers:
     teams:
       - name: "project-maintainers"
         members:
-          - githubhandle
-          - kmova
-          - prateekpandey14
-          - shovanmaity
           - abhinandan-purkait
-          - alex130469
           - avishnu
-          - mhkarimi1383
           - niladrih
           - orville-wright
           - tiagolobocastro
+      - name: "special-maintainers"
+        members:
+          - alex130469    # CNCF liaison
+          - mhkarimi1383  # rawfile-localpv sub-project maintainer
